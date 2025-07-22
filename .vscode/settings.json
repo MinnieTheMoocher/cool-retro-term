@@ -1,0 +1,29 @@
+{
+    "task.autoDetect": "off",
+    "makefile.configureOnOpen": false,
+    "makefile.configureOnEdit": false,
+    "cmake.configureOnOpen": false,
+    "cmake.configureOnEdit": false,
+    "cSpell.words": [
+        "coeff",
+        "contextmenu",
+        "Filippo",
+        "fract",
+        "greyscale",
+        "highp",
+        "ifdef",
+        "ksession",
+        "kterminal",
+        "lowp",
+        "mediump",
+        "qtquick",
+        "randval",
+        "RGBA",
+        "Scognamiglio",
+        "settingswindow",
+        "showsettings",
+        "smoothstep",
+        "texel",
+        "wintitle"
+    ]
+}
