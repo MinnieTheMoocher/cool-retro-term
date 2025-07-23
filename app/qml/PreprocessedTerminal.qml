@@ -110,7 +110,7 @@ Item{
         width: ensureMultiple(rawWidth, devicePixelRatio)
         height: ensureMultiple(rawHeight, devicePixelRatio)
 
-        /** Ensure size is a multiple of factor. This is needed for pixel perfect scaling on highdpi screens. */
+        /** Ensure size is a multiple of factor. This is needed for pixel perfect scaling on high dpi screens. */
         function ensureMultiple(size, factor) {
             return Math.round(size / factor) * factor;
         }

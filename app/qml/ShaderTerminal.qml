@@ -65,7 +65,7 @@ Item {
          property real horizontalSyncStrength: Utils.lint(0.05, 0.35, horizontalSync)
          property real glowingLine: appSettings.glowingLine * 0.2
 
-         // Fast burnin properties
+         // Fast burn-in properties
          property real burnIn: appSettings.burnIn
          property real burnInLastUpdate: burnInEffect.lastUpdate
          property real burnInTime: burnInEffect.burnInFadeTime
@@ -79,7 +79,7 @@ Item {
 
          property size virtualResolution: parent.virtualResolution
 
-         // Rasterization might display oversamping issues if virtual resolution is close to physical display resolution.
+         // Rasterization might display oversampling issues if virtual resolution is close to physical display resolution.
          // We progressively disable rasterization from 4x up to 2x resolution.
          property real rasterizationIntensity: Utils.smoothstep(2.0, 4.0, _screenDensity)
 
